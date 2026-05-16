@@ -1,0 +1,13 @@
+group,total_accounts,step,accounts_reached,pct_of_group
+control,1000,signed_up,980,98.0
+control,1000,viewed_checklist,395,39.5
+control,1000,created_project,561,56.1
+control,1000,invited_teammate,401,40.1
+control,1000,completed_task,432,43.2
+control,1000,upgraded,135,13.5
+treatment,1000,signed_up,974,97.4
+treatment,1000,viewed_checklist,810,81.0
+treatment,1000,created_project,625,62.5
+treatment,1000,invited_teammate,478,47.8
+treatment,1000,completed_task,532,53.2
+treatment,1000,upgraded,150,15.0

@@ -1,0 +1,4 @@
+scenario,incremental_activations,incremental_trial_to_paid_conversions,annual_revenue_impact_$,estimated_downside
+1. Ship to all accounts,383,142,75315,Enterprise-trial drag can wipe out much of the upside.
+2. Ship to self-serve + small only,389,136,97070,May leave some mid-market upside uncaptured; requires gating logic.
+3. Do not ship,0,0,0,"No rollout risk, but all observed SMB/self-serve upside is left on the table."
