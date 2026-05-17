@@ -1,6 +1,6 @@
-# saas-ab-test-onboarding
+# B2B SaaS Onboarding Experiment: Activation vs. Revenue Tradeoffs
 
-**Does guided onboarding actually work — and for whom?**
+**Product Analytics Case Study by Moses Koroma**
 
 A full product experiment analysis examining a 90-day A/B test run by a B2B project management SaaS company. The experiment tested whether a guided onboarding checklist improved account activation. The answer was yes — but only for half the customer base.
 
